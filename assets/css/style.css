@@ -1,0 +1,87 @@
+/* Reset básico */
+body,
+html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* Header como banner full screen */
+.site-header {
+    height: 100vh;
+    background: url("../images/backgrounds/fundo_inicial_5.jpg") no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+
+/* Navbar transparente sobre a imagem */
+.navbar {
+    background: rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Texto no banner */
+.site-header h1 {
+    z-index: 1;
+}
+
+/* Banner (header) */
+.site-header {
+    height: 100vh;
+    /* ocupa 100% da tela */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Section Sobre */
+.section {
+    padding: 80px 10%;
+    background: #fff;
+    position: relative;
+    z-index: 10;
+}
+
+/* section Data */
+.bg-image,
+.bg-image-1 {
+    position: relative;
+    z-index: 0;
+    /* garante que o conteúdo fique acima do overlay */
+}
+
+.bg-image::before,
+.bg-image-1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: -1;
+    /* joga o overlay atrás do conteúdo */
+}
+
+
+.bg-image-1 {
+    background: url(../images/backgrounds/bg-10.jpg) no-repeat center center/cover;
+}
+
+.bg-image-1::before {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.facts i {
+    color: #fff;
+    font-size: 3em;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.facts h3 {
+    color: #fff;
+    text-align: center;
+    font-weight: 400;
+}
