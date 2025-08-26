@@ -8,6 +8,8 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
     <!-- Icones  bootstrap -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.min.css">
+    <!-- Inclua o JS do Bootstrap 5 no final do body -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <title>Document</title>
 </head>
 
@@ -24,11 +26,11 @@
                     <li class="nav-item"><a class="nav-link" href="#sobre">SOBRE</a></li>
                     <li class="nav-item"><a class="nav-link" href="#data">DATA</a></li>
                     <li class="nav-item"><a class="nav-link" href="#inscricao">INSCRIÇÃO</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">DECLARAÇÃO</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">PROGRAMAÇÃO</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">FALE CONOSCO</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">LOCAL DO EVENTO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#declaracao">DECLARAÇÃO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#programacao">PROGRAMAÇÃO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faleConosco">FALE CONOSCO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#localizacao">LOCAL DO EVENTO</a></li>
                 </ul>
             </div>
         </div>
@@ -242,12 +244,232 @@
                 </div>
 
                 <div class="text-center mt-5">
-                    <button type="submit" class="btn btn-black btn-lg" id="registration-submit-btn">Enviar inscrição</button>
+                    <button type="submit" class="btn btn-dark btn-lg" id="registration-submit-btn">Enviar inscrição</button>
                     <div id="carregandoFormInscricao" style="display:none">Enviando, aguarde...</div>
                 </div>
             </form>
         </div>
     </section>
+    <section id="faq" class="section faq">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <h3 class="section-title">FAQs</h3>
+                </div>
+            </div>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq1">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                            As vagas são limitadas?
+                        </button>
+                    </h2>
+                    <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="faq1" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Sim, as vagas são limitadas.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq2">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            Qual é o valor da inscrição?
+                        </button>
+                    </h2>
+                    <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            1 kg de alimento não perecível.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq3">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            Preciso me inscrever para participar? Como faço minha inscrição?
+                        </button>
+                    </h2>
+                    <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Sim, é necessário se inscrever previamente para garantir sua participação. As inscrições podem ser feitas através do link: <b>INSCRIÇÕES</b>.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq4">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            O evento terá transmissão online para quem não puder comparecer?
+                        </button>
+                    </h2>
+                    <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="faq4" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Não, o evento será exclusivamente presencial.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq5">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            Como faço para cancelar minha inscrição, caso não possa comparecer?
+                        </button>
+                    </h2>
+                    <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="faq5" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Informe a organização pelo e-mail <b>forumcuidadofarmaceutico@crf-pr.org.br</b> para que possamos disponibilizar a vaga para outra pessoa.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="declaracao" class="section partner">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h3 class="section-title">Declaração de Inscrição</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12" id="declaracao-msg" style="display:none;">
+                    <div class="alert"></div>
+                </div>
+            </div>
+            <div class="row">
+                <form action="controller/controller_declaracao.php" id="declaracao-form">
+                    <div class="d-flex col-md-10">
+                        <input type="text" class="form-control cpf me-2" placeholder="Informe o CPF para emitir a sua declaração" id="decCpf" name="cpf" maxlength="14" required="">
+                        <button type="submit" class="btn btn-dark" id="declaracao-submit">
+                            Emitir
+                        </button>
+                    </div>
+                    <!-- alerta bootstrap para CPF inválido -->
+                    <div id="decCpfAlert" class="alert alert-danger mt-2" style="display:none; padding:5px; font-size:0.9em;">
+                        CPF inválido. Verifique e tente novamente.
+                    </div>
+                </form>
+
+                <div id="carregandoDeclaracaoInscricao" style="margin-top:20px; display:none;">
+                    Carregando a declaração, em breve o dowload será realizado. Aguarde...
+                </div>
+                <div id="declaracaoInscricaoPdf" style="width:1px; height:1px; position:fixed;"></div>
+            </div>
+        </div>
+    </section>
+    <section id="programacao" class="section schedule">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h3 class="section-title">Programação</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="" style="padding:25px 0 !important;">
+                        <h4>Tema</h4>
+                        <ul class="list-arrow-right">
+                            <li style="font-weight: normal;color: #0096bb"><strong>08:00 - 08:30</strong>	Credenciamento</li>
+                            <li style="font-weight: normal"><strong>08:30 - 09:00</strong> Diretores e autoridades	- Abertura</li>
+                            <li style="font-weight: normal"><strong>09:00 - 10:00</strong> <strong style="color:blue">| Arena Principal |</strong>	Thiago de Melo - O Papel do Farmacêutico no Futuro da Saúde Digital</li>
+                            <li style="font-weight: normal"><strong>10:00 - 10:45</strong> <strong style="color:blue">| Arena 1 |</strong>	Jauri Siqueira - Exames Rápidos e Point-of-care em Farmácias e Consultórios Farmacêuticos</li>
+                            <li style="font-weight: normal"><strong>10:00 - 10:45</strong> <strong style="color:blue">| Arena 3 |</strong>	Felipe Ramos - Farmácia e Toxicologia Forense: O Papel do Farmacêutico na Investigação Criminal</li>
+                            <li style="font-weight: normal"><strong>10:00 - 10:45</strong> <strong style="color:blue">| Arena 5 |</strong>	Guilherme Cattani - Farmácia Estética e Regulação: O Que Você Precisa Saber para Atuar na Área</li>
+                            <li style="font-weight: normal;color: #0096bb"><strong>10:45 - 11:00</strong>	Intervalo</li>
+                            <li style="font-weight: normal"><strong>11:00 - 11:45</strong> <strong style="color:blue">| Arena 1 |</strong>	Bruce Cardoso	- Depressão Unipolar x Depressão bipolar - Particularidades nas abordagens farmacoterapêuticas</li>
+                            <li style="font-weight: normal"><strong>11:00 - 11:45</strong> <strong style="color:blue">| Arena 3 |</strong>	Ana Helena Ulbrich - Saúde 4.0: INTELIGÊNCIA ARTIFICIAL A SERVIÇO DA SAÚDE - Auxiliando o farmacêutico clínico a cuidar do paciente</li>
+                            <li style="font-weight: normal"><strong>11:00 - 11:45</strong> <strong style="color:blue">| Arena 5 |</strong>	Bruno Minozzo - Fitoterapia e a transformação digital: aplicação de novas tecnologias para melhores resultados em saúde</li>
+                            <li style="font-weight: normal;color: #0096bb"><strong>11:45 - 12:30</strong>	Intervalo</li>
+                            <li style="font-weight: normal"><strong>12:30 - 13:15</strong> <strong style="color:blue">| Arena 1 |</strong>	Lígia Favoretto - Liderança 5.0: Como o Farmacêutico Pode Usar a Comunicação e a Tecnologia para Inspirar, Engajar e Transformar</li>
+                            <li style="font-weight: normal"><strong>12:30 - 13:15</strong> <strong style="color:blue">| Arena 3 |</strong>	Géssica Miranda - Cannabis Medicinal e Inovação farmacêutica: Oportunidades clínicas e tecnológicas</li>
+                            <li style="font-weight: normal"><strong>12:30 - 13:15</strong> <strong style="color:blue">| Arena 5 |</strong>	Fabricio Silva - Farmácia 4.0: Inteligência Artificial e Big Data Aplicados à Saúde</li>
+                            <li style="font-weight: normal"><strong>13:15 - 14:00</strong> <strong style="color:blue">| Arena 1 |</strong>	Cinthia Caldas Rios Soares - Como o Farmacêutico Pode Ampliar seu Papel na Farmácia Clínica e Acompanhamento do Paciente (RQE)</li>
+                            <li style="font-weight: normal"><strong>13:15 - 14:00</strong> <strong style="color:blue">| Arena 3 |</strong>	Tiago Bocalon	- Estratégias Digitais: Fortalecendo a Presença Farmacêutica nas Redes Sociais</li>
+                            <li style="font-weight: normal"><strong>13:15 - 14:00</strong> <strong style="color:blue">| Arena 5 |</strong>	Luís Mário Rezende Júnior - Uso de Inteligência Artificial na Detecção e Prevenção de Doenças em Idosos</li>
+                            <li style="font-weight: normal"><strong>14:05 - 14:50</strong> <strong style="color:blue">| Arena 1 |</strong>	Daniela Marreco Cerqueira - ANVISA - Boas Práticas Regulatórias e a Evolução do Mercado Farmacêutico</li>
+                            <li style="font-weight: normal"><strong>14:05 - 14:50</strong> <strong style="color:blue">| Arena 3 |</strong>	Gustavo Pires - Desafios Regulatórios para Farmacêuticos no Uso de Tecnologias Emergentes</li>
+                            <li style="font-weight: normal"><strong>14:05 - 14:50</strong> <strong style="color:blue">| Arena 5 |</strong>	Carlos Eduardo Rocha Garcia 	- Cuidado Farmacêutico na Orientação de Uso de Suplementos&nbsp;Alimentares</li>
+                            <li style="font-weight: normal;color: #0096bb"><strong>14:50 - 15:00</strong>	Intervalo</li>
+                            <li style="font-weight: normal"><strong>15:00 - 16:00</strong> <strong style="color:blue">| Arena 1 | </strong>	Lucas Portilho - Personalização na Manipulação: Como a Tecnologia Está Revolucionando a Farmácia Magistral</li>
+                            <li style="font-weight: normal"><strong>15:00 - 16:00</strong> <strong style="color:blue">| Arena 3 | </strong>	Adriano Falvo	- SNGPC: Gestão de Medicamentos Controlados: Como Evitar Erros e Garantir Conformidade</li>
+                            <li style="font-weight: normal"><strong>15:00 - 16:00</strong> <strong style="color:blue">| Arena 5 | </strong>	Vitor Costa - Do Offline ao Omnichannel: Estratégias Digitais que Potencializam Resultados na Farmácia</li>
+                            <li style="font-weight: normal"><strong>16:15 - 17:45</strong> <strong style="color:blue">| Arena Principal | </strong>	Higor Guerim e Natasha Ramos - Rosto, Corpo, Ciência e Sucesso: A Trajetória do Farmacêutico Especialista em Estética</li>
+                            <li style="font-weight: normal;color: #0096bb"><strong>17:45 - 18:30</strong>	Encerramento diretores e convidados</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="faleConosco" class="section registration">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h3 class="section-title">Fale Conosco</h3>
+                </div>
+            </div>
+            <form action="controller/controller_faleconosco.php" id="faleconosco-form" method="POST">
+                <div class="row">
+                    <div class="col-md-12 mt-3" id="faleconosco-msg" style="display:none;">
+                        <div class="alert"></div>
+                    </div>
+                    <div class="col-md-12 mt-3">
+                        <div class="form-group">
+                            <input type="text" class="form-control upper" placeholder="Nome Completo" id="nome" name="nome" maxlength="200" required="">
+                        </div>                        
+                    </div>
+                    <div class="col-md-6 mt-3">
+                        <div class="form-group">
+                            <input type="email" class="form-control lower" placeholder="Email" id="email" name="email" maxlength="100" required="">
+                        </div>                        
+                    </div>
+                    <div class="col-md-6 mt-3">
+                        <div class="form-group">
+                           <select class="form-control" id="moticacao" name="moticacao" required="">
+                                <option value="">Motivação</option>
+                                <option value="Dúvida">Dúvida</option>
+                                <option value="Financeiro">Financeiro</option>
+                                <option value="Suporte Técnico">Suporte Técnico</option>
+                                <option value="Cancelamento Inscrição" selected="">Cancelamento Inscrição</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-12 mt-3">
+                        <div class="form-group">
+                            <input type="text" class="form-control upper" placeholder="Assunto" id="assunto" name="assunto" maxlength="150" required="">
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-12 mt-3">
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" id="mensagem" name="mensagem" placeholder="Escreva sua mensagem" maxlength="300" required=""></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <button type="submit" class="btn btn-dark btn-lg" id="faleconosco-submit-btn">Enviar manifestação</button>
+                    <div id="carregandoFormFaleconosco" style="display:none">Enviando, aguarde...</div>
+                </div>
+            </form>
+        </div>
+    </section>
+    <section id="localizacao" class="section location">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-3">
+                    <h3 class="section-title">Local do Evento</h3>
+                    <address>
+                        <p>Rafain Palace Hotel &amp; Convention<br>Avenida Olímpio Rafagnin, 2357<br>Parque Imperatriz, Foz do Iguaçu - PR</p>
+                    </address>
+                </div>
+                <div class="col-sm-9">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.0404870813374!2d-54.57702152459221!3d-25.523278035282854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f6f9a7f437de7b%3A0x6d91dca6ebc5f735!2sAv.%20Ol%C3%ADmpio%20Rafagnin%2C%202357%20-%20Parque%20Imperatriz%2C%20Foz%20do%20Igua%C3%A7u%20-%20PR%2C%2085862-210!5e0!3m2!1spt-BR!2sbr!4v1723551843821!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
 </body>
 
 
@@ -328,5 +550,9 @@
         if (ufSelect.value) onUFChange();
     })();
 </script>
+
+<script src="js/inscricoes.js"></script>
+<script src="js/declaracao.js"></script>
+<script src="js/faleconosco.js"></script>
 
 </html>
